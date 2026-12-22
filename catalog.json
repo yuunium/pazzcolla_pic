@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-24",
+  "version": "2026-12-22",
   "groups": [
     {
       "name": "パズル系火力覚醒",
@@ -35,7 +35,8 @@
         "double_waterwood",
         "double_woodfire",
         "pro_manipulate",
-        "kasoku"
+        "kasoku",
+        "shuriken"
       ]
     },
     {
@@ -119,7 +120,8 @@
         "parts_break",
         "soul_b",
         "soul_r",
-        "soul_w"
+        "soul_w",
+        "hitai"
       ]
     },
     {
